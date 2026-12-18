@@ -69,7 +69,7 @@ All five Excel data quality checks passed for the analysed November dataset.
 
 ## Energy Market Dashboard
 
-![Energy Market Analytics](dashboards/energy_market_analytics.png)
+![Energy Market Analytics](images/energy_market_analytics.png)
 
 The Tableau dashboard presents electricity market price patterns and aggregated price metrics, supporting the identification of market trends and price variability.
 
@@ -89,7 +89,7 @@ The Excel model simulates monthly electricity procurement costs for a consumer w
 
 ### Portfolio Summary
 
-![Portfolio Summary](dashboards/portfolio_summary.png)
+![Portfolio Summary](images/portfolio_summary.png)
 
 | Metric | Result |
 |---|---:|
@@ -101,7 +101,7 @@ The Excel model simulates monthly electricity procurement costs for a consumer w
 
 The model compares electricity procurement costs under different proportions of fixed-price hedging and spot market exposure.
 
-![Portfolio Hedging](dashboards/portfolio_hedging.png)
+![Portfolio Hedging](images/portfolio_hedging.png)
 
 ### Results at 50% Hedging
 
@@ -119,7 +119,7 @@ These results represent a historical simulation based on a hypothetical fixed he
 
 The model evaluates five hedging ratios under three electricity price scenarios.
 
-![Scenario Analysis](dashboards/scenario_analysis.png)
+![Scenario Analysis](images/scenario_analysis.png)
 
 | Hedge Ratio | Simulated Cost Range | Range Reduction |
 |---|---:|---:|
@@ -138,16 +138,26 @@ The model evaluates five hedging ratios under three electricity price scenarios.
 
 ## Project Structure
 
-    energy-market-analytics/
-    ├── dashboards/
-    ├── data/
-    │   ├── raw/
-    │   └── processed/
-    ├── models/
-    ├── sql/
-    └── README.md
+```text
+energy-market-analytics/
+|-- images/
+|   |-- energy_market_analytics.png
+|   |-- portfolio_summary.png
+|   |-- portfolio_hedging.png
+|   `-- scenario_analysis.png
+|-- sql/
+|   |-- 01_create_staging.sql
+|   |-- 02_data_quality_checks.sql
+|   |-- 03_create_daily_price_metrics.sql
+|   |-- 04_create_monthly_price_metrics.sql
+|   |-- 05_create_hourly_price_metrics.sql
+|   `-- 06_analytics_quality_checks.sql
+|-- .gitignore
+`-- README.md
+```
 
-The structure represents the local project. Public repository contents may differ depending on data redistribution permissions.
+The repository contains SQL scripts, project documentation and dashboard screenshots. Source datasets and original Excel and Tableau workbooks are not included. Full reproduction requires access to the original models and source data.
+
 
 ## Reproducing the Analysis
 

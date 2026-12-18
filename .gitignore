@@ -17,3 +17,4 @@ Thumbs.db
 
 # Local editor settings
 .vscode/
+!/images/*.png
