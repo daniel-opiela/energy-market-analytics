@@ -1,0 +1,19 @@
+# Source and processed data
+data/
+
+# Workbooks containing market data
+*.xlsx
+*.twb
+*.twbx
+
+# Visualisations pending data usage verification
+*.png
+*.pdf
+
+# Temporary and system files
+~$*
+Thumbs.db
+.DS_Store
+
+# Local editor settings
+.vscode/
