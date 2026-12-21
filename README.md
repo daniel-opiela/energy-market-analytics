@@ -196,3 +196,19 @@ GitHub: https://github.com/daniel-opiela
 ## Disclaimer
 
 This is an independent portfolio project. It is not affiliated with or commissioned by any energy company. The results are illustrative and do not constitute investment or energy trading advice.
+
+## Data Source and Reuse
+
+Source: Polskie Sieci Elektroenergetyczne S.A. (PSE), https://raporty.pse.pl/
+
+Dataset: SDAC electricity prices, November 2026.
+
+Data retrieved on 15 December 2026.
+
+The original data have been processed, validated, aggregated and visualised for analytical and educational purposes.
+
+This is an independent portfolio project. It is not affiliated with, endorsed by or commissioned by PSE.
+
+The original source dataset is not redistributed in this repository.
+
+Informacja pozyskana ze strony PSE (raporty.pse.pl), wg stanu strony na dzień 15.12.2026, przetworzona w części.
